@@ -14,7 +14,7 @@
 	},
 	"noise": {
 		"min_y": 0,
-		"height": 0,
+		"height": 16,
 		"size_horizontal": 1,
 		"size_vertical": 1,
 		"sampling": {
